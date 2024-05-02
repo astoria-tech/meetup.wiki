@@ -14,6 +14,13 @@
 #### 3. Set up Secrets
 - Create repository secrets for `ASTRO_CONFIG_SITE` and `ASTRO_CONFIG_BASE`
 
+
+```ASTRO_CONFIG_SITE
+https://YOUR-GITHUB-USERNAME.github.io
+```
+
+https://docs.astro.build/en/reference/configuration-reference/
+
 #### 4. Push & PR
 - Push changes to your personal fork
 - Create PR explaining the changes, a screenshot if applicable, and a URL to the page that should be reviewed
