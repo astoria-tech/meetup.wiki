@@ -1,8 +1,7 @@
-We are using a fork of the meetup repo deployed to your own GitHub Pages as a staging environment.
-
+#### Follow this guide to create a staging environment.
 > A staging environment is a controlled, production-like space used to test software changes before they go live. 
 
-## How to set up
+## Setup Guide
 
 #### 1. Clone, Fork, Set Origin
 - Clone the meetup repo `git clone https://github.com/astoria-tech/meetup.git`
