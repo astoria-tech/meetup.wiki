@@ -1,11 +1,18 @@
-Clone the meetup repo `git clone https://github.com/astoria-tech/meetup.git`
+> A staging environment is a controlled, production-like space used to test software changes before they go live. 
 
-Fork the repo. In the example we've named it "meetup" 
+## Step-by-step guide
 
-Set git origin to your personal repo `git remote add personal https://github.com/YOUR-GITHUB-USERNAME/meetup.git`
+#### 1. Clone, Fork, Set Origin
+- Clone the meetup repo `git clone https://github.com/astoria-tech/meetup.git`
+- Fork the repo. In the example we've named it "meetup" 
+- Set a new git origin to your personal repo `git remote add personal https://github.com/YOUR-GITHUB-USERNAME/meetup.git`
 
-Go to your personal meetup fork on GitHub. E.g. https://github.com/YOUR-GITHUB-USERNAME/meetup
-Enable actions
-Create repository secrets for `ASTRO_CONFIG_SITE` and `ASTRO_CONFIG_BASE`
-Push changes to your personal fork
-Create PR explaining the changes, a screenshot if applicable, and a URL to the page that should be reviewed
+#### 2. Enable Actions
+- Go to your personal meetup fork on GitHub. E.g. https://github.com/YOUR-GITHUB-USERNAME/meetup, and enable Actions
+
+#### 3. Set up Secrets
+- Create repository secrets for `ASTRO_CONFIG_SITE` and `ASTRO_CONFIG_BASE`
+
+#### 4. Push & PR
+- Push changes to your personal fork
+- Create PR explaining the changes, a screenshot if applicable, and a URL to the page that should be reviewed
