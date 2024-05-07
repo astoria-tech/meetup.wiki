@@ -4,4 +4,4 @@ Welcome to the wiki! Here you can find documentation, guides, and resources rela
 
 ## Table of Contents
 
-- [Staging](https://github.com/astoria-tech/meetup/wiki/Staging)
+- [How to Contribute](https://github.com/astoria-tech/meetup/wiki/How-to-Contribute)
