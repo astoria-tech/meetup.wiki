@@ -18,9 +18,9 @@ E.g.:
 
 - I make a username/overhaul-1 branch from personal/main and make my commits:
 ```
-"feat: dark mode"
-"fix: /links page css margins"
-"fix: /links page routing"
+commit #1 "feat: dark mode"
+commit #2 "fix: /links page css margins"
+commit #3 "fix: /links page routing"
 ```
 - I then create a PR to merge username/overhaul-1 into origin/main
 
