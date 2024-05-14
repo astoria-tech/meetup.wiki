@@ -10,8 +10,7 @@ E.g.:
   - `git add .` (this adds all files to the commit)
   - `git push personal username/new-branch-name`
 
-- When done with the changes, create a PR to merge username/new-branch-name into origin/main.
-  - From your personal fork's GitHub page, make sure you have selected the branch you want to merge:
+- When done with the changes, create a PR to merge username/new-branch-name into origin/main. From your personal fork's GitHub page, make sure you have selected the branch you want to merge:
 ![image](https://github.com/astoria-tech/meetup/assets/36555654/3673a604-8f1f-455b-a0e6-b41150080d97)
 
 
