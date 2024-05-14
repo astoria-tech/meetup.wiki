@@ -7,7 +7,7 @@ E.g.:
 - Create a new branch from personal/main and make commits to that new branch.
   - `git checkout -b username/new-branch-name main`
   - `git commit -m "commit message"`
-  - `git add .`
+  - `git add .` (this adds all files to the commit)
   - `git push personal username/new-branch-name`
 
 - When done with the changes, create a PR to merge username/new-branch-name into origin/main.
