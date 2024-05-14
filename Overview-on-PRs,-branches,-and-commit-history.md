@@ -4,8 +4,16 @@ If you have no previous branch, just use main as a base.
 
 E.g.:
 
-- I create a username/feature-1 branch from personal/main and make my commits.
-- I then create a PR to merge username/feature-1 into origin/main
+- Create a new branch from personal/main and make commits to that new branch.
+  - `git checkout -b username/new-branch-name main`
+  - `git commit -m "commit message"`
+  - `git add .`
+  - `git push personal username/new-branch-name`
+
+- When done with the changes, create a PR to merge username/new-branch-name into origin/main.
+  - From your personal fork's GitHub page, make sure you have selected the branch you want to merge:
+![image](https://github.com/astoria-tech/meetup/assets/36555654/3673a604-8f1f-455b-a0e6-b41150080d97)
+
 
 The previous PR is not merged yet, but I'm ready to work on more stuff.
 
