@@ -1,5 +1,6 @@
 ### Working on one change at a time
 When working on one issue/update/change at a time, use your previous branch as a base and have only one PR pending at a time.
+If you have no previous branch, just use main as a base.
 
 E.g.:
 
