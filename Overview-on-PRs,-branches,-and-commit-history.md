@@ -27,13 +27,19 @@ When working on a lot of different types of changes (aka overhaul), you can make
 
 E.g.:
 
-- I make a username/overhaul-1 branch from personal/main and make my commits:
+1. Make a overhaul-1 branch from personal/main:
 ```
-commit #1 "feat: dark mode"
-commit #2 "fix: /links page css margins"
-commit #3 "fix: /links page routing"
+git checkout personal/main    
+git pull origin/main           # Ensure you have the latest changes from origin/main
+git checkout -b overhaul-1     # Create and switch to a new branch named overhaul-1
 ```
-- I then create a PR to merge username/overhaul-1 into origin/main
+2. Make specific commits, one per change (add all files related to that change). E.g:
+```
+git add . && git commit -m "feat: dark mode"        # Adds all files, then commits
+git add . && git commit -m "style: /links margins"  # Adds all files, then commits
+git add . && git commit -m "fix: /links routing"    # Adds all files, then commits
+```
+3. Create a PR to merge username/overhaul-1 into origin/main (see image guide above)
 
 ### References
 [How to write commit messages (Conventional Commits)](https://www.conventionalcommits.org/en/v1.0.0/)
