@@ -16,8 +16,8 @@ E.g.:
 
 The previous PR is not merged yet, but I'm ready to work on more stuff.
 
-- I create a username/bugfix-1 _from username/feature-1_ and make my commits
-- I then create a _draft PR_ to merge username/bugfix-1 into origin/main
+- I create a username/feature-2 _from username/feature-1_ and make my commit
+- I then create a _draft PR_ to merge username/feature-2 into origin/main
 
 ### Working on a lot of changes at a time (careful!)
 When working on a lot of small changes (overhaul), you can make a username/overhaul-name branch and make one commit per feature/bugfix etc. This will become a big PR that will be merged using `Merge Commit` so as to keep track of all the changes.
