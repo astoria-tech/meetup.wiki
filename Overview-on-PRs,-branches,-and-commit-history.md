@@ -35,9 +35,9 @@ git checkout -b overhaul-1     # Create and switch to a new branch named overhau
 ```
 2. Make specific commits, one per change (add all files related to that change). E.g:
 ```
-git add . && git commit -m "feat: dark mode"        # Adds all files, then commits
-git add . && git commit -m "style: /links margins"  # Adds all files, then commits
-git add . && git commit -m "fix: /links routing"    # Adds all files, then commits
+git add . && git commit -m "feat: dark mode"        # Adds all files && commits
+git add . && git commit -m "style: /links margins"  # Adds all files && commits
+git add . && git commit -m "fix: /links routing"    # Adds all files && commits
 ```
 3. Create a PR to merge username/overhaul-1 into origin/main (see image guide above)
 
