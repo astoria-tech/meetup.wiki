@@ -15,7 +15,7 @@ git push personal new-branch      # Pushes 'new-branch' branch to 'personal' rem
 ![image](https://github.com/astoria-tech/meetup/assets/36555654/3673a604-8f1f-455b-a0e6-b41150080d97)
 
 
-The previous PR is not merged yet, but I'm ready to work on more stuff.
+### The previous PR is not merged yet, but I'm ready to work on more stuff.
 
 1. Create a new branch based on the previous branch, and commit:
 ```
