@@ -23,7 +23,7 @@ git checkout -b feature-2  # Create and switch to a new branch named feature-2
 2. Create a _draft PR_ to merge username/feature-2 into origin/main
 
 ## Working on a lot of changes (be careful)
-When working on a lot of small changes (overhaul), you can make a username/overhaul-name branch and make one commit per feature/bugfix etc. This will become a big PR that will be merged using `Merge Commit` so as to keep track of all the changes.
+When working on a lot of different types of changes (aka overhaul), you can make a username/overhaul-name branch and make one commit per feature/bugfix etc. This will become a big PR that will be merged using `Merge Commit` so as to keep track of all the changes.
 
 E.g.:
 
