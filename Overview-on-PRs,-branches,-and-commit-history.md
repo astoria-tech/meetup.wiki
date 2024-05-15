@@ -1,25 +1,28 @@
-### Working on one change at a time
+## Working on one change at a time
 When working on one issue/update/change at a time, use your previous branch as a base and have only one PR pending at a time.
 If you have no previous branch, just use main as a base.
 
-E.g.:
-
-- Create a new branch from personal/main and make commits to that new branch.
-  - `git checkout -b username/new-branch-name main`
+1. Create a new branch from personal/main and make commits to that new branch.
+  - `git checkout -b new-branch-name main`
   - `git commit -m "commit message"`
   - `git add .` (this adds all files to the commit)
-  - `git push personal username/new-branch-name`
+  - `git push personal new-branch-name`
 
-- When done with the changes, create a PR to merge username/new-branch-name into origin/main. From your personal fork's GitHub page, make sure you have selected the branch you want to merge:
+2. Create a PR to merge new-branch-name into origin/main. From your personal fork's GitHub page, make sure you have selected the branch you want to merge:
 ![image](https://github.com/astoria-tech/meetup/assets/36555654/3673a604-8f1f-455b-a0e6-b41150080d97)
 
 
 The previous PR is not merged yet, but I'm ready to work on more stuff.
 
-- I create a username/feature-2 _from username/feature-1_ and make my commit
-- I then create a _draft PR_ to merge username/feature-2 into origin/main
+1. Create a new branch based on the previous branch, and commit:
+```
+git checkout feature-1
+git pull origin feature-1  # Ensure you have the latest changes from feature-1
+git checkout -b feature-2  # Create and switch to a new branch named feature-2
+```
+2. Create a _draft PR_ to merge username/feature-2 into origin/main
 
-### Working on a lot of changes at a time (careful!)
+## Working on a lot of changes (be careful)
 When working on a lot of small changes (overhaul), you can make a username/overhaul-name branch and make one commit per feature/bugfix etc. This will become a big PR that will be merged using `Merge Commit` so as to keep track of all the changes.
 
 E.g.:
